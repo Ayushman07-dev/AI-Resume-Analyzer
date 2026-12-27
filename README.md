@@ -58,3 +58,22 @@ Ayushman Kumar — B.Tech CSE (AI & ML)
 ## Web dashboard
 
 Run locally with `python -m streamlit run app.py`. The dashboard reuses the original analysis engine.
+
+### Streamlit Community Cloud
+
+Deploy the `main` branch with **app.py** as the entrypoint (not
+`ai_resume_analyzer.py`). The latter remains the original interactive CLI.
+The dashboard supports file upload, sample resumes, all 10 role requirements,
+job descriptions (text or file), candidate profile, ATS breakdown, prioritized
+skill-gap roadmaps, and TXT/JSON downloads.
+
+Tested with Python 3.12. Run all CLI and web tests with:
+
+```bash
+python -m pip install -r requirements.txt
+python -m unittest -v
+```
+
+Uploaded files are processed on the server in temporary directories. Use a
+redacted resume for public demos; reports can contain personal information.
+Scanned PDFs without selectable text require OCR separately.

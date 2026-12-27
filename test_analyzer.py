@@ -44,7 +44,7 @@ class TestExtraction(unittest.TestCase):
     def test_sections_ignore_project_titles(self):
         found = ra.detect_sections("Education\nEducation Management System\n"
                                    "Technical Skills\nProjects")
-        self.assertEqual(found, {"education", "skills", "projects"})ṇ
+        self.assertEqual(found, {"education", "skills", "projects"})
 
 
 class TestMatching(unittest.TestCase):
