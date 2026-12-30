@@ -2,6 +2,12 @@
 
 A Python command-line application for resume evaluation, career guidance and placement preparation.
 
+## Available on Agensi
+
+The ATS scoring feature is also available as a standalone AI agent skill on Agensi. It provides a rule-based resume readiness score (0–100), a seven-category breakdown, detected skills and targeted improvement suggestions. This marketplace skill is separate from the original CLI and Streamlit dashboard.
+
+**[View ATS Resume Analyzer on Agensi](https://www.agensi.io/skills/ats-resume-analyzer)**
+
 ## Features
 
 - Read TXT, PDF and DOCX resumes.
